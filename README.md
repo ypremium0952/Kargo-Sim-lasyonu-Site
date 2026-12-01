@@ -1,4 +1,4 @@
-# Kargo Şirketi Simülasyonu — MyWish Labs web sitesi
+# Kargo Şirketi Simülasyonu — AKM Gamez web sitesi
 
 Statik HTML/CSS/JS. npm, React veya derleme gerekmez. Oyun dosyalarından bağımsızdır. Görseller oyunun mevcut ekran görüntüleri ve ikonundan dönüştürülmüştür.
 
@@ -11,8 +11,8 @@ Statik HTML/CSS/JS. npm, React veya derleme gerekmez. Oyun dosyalarından bağı
 
 ## Yayın öncesi zorunlu kontroller
 - `site.js`: Kullanıcının verdiği destek e-postası (`ypremium0952@gmail.com`) eklendi; gelen taleplerin takip edildiğini doğrula ve mağaza URL'lerini ekle. Mağaza URL'leri boşken sahte indirme bağlantısı gösterilmez. E-posta bağlantısı talep göndermek için kullanılabilir; gerçek silme işlemi yayıncı tarafından yürütülmelidir.
-- `privacy/index.html`: yasal veri sorumlusu adı/unvanı ve adresi, gerçek işleme amaçları/hukuki sebepler, saklama süreleri ve silme istisnaları, yurt dışı aktarım mekanizması ve hizmet sağlayıcıları, hedef kitle/çocuklar, reklam ayarları, SDK veri beyanları ve yürürlük tarihi tamamlanmalıdır. Taslak uyarısını ancak kontroller bittikten sonra kaldır.
-- `account-deletion/index.html`: gerçek başvuru/silme prosedürünü, doğrulama adımlarını ve süreleri yaz. Site sadece bilgi ve yapılandırılırsa e-posta bağlantısı sunar, veri silmez. Oyunda hesap oluşturma destekleniyorsa Apple uygulama içinden silmeyi başlatmayı, Google Play uygulama içi ve web yolu sunulmasını ister. Firebase Auth, Firestore sıralama ve ilişkili kayıtlar, platform bulut yedekleri ve Sign in with Apple token iptali gibi konuları gerçek uygulamada ele al. Sırf hesap çıkışı veya uygulama silme yeterli değildir.
+- `privacy/index.html`: yasal veri sorumlusu adı/unvanı ve adresi, gerçek işleme amaçları/hukuki sebepler, saklama süreleri ve silme istisnaları, yurt dışı aktarım mekanizması ve hizmet sağlayıcıları, hedef kitle/çocuklar, reklam ayarları, SDK veri beyanları ve yürürlük tarihi tamamlanmalıdır. Gizlilik sayfasındaki metnin gerçek uygulama ile uyumunu yayın öncesinde doğrula.
+- `account-deletion/index.html`: gerçek başvuru/silme prosedürünü, doğrulama adımlarını ve süreleri yaz. Site e-posta üzerinden talep kanalı sunar; otomatik veri silmez. Oyunda hesap oluşturma destekleniyorsa Apple uygulama içinden silmeyi başlatmayı, Google Play uygulama içi ve web yolu sunulmasını ister. Firebase Auth, Firestore sıralama ve ilişkili kayıtlar, platform bulut yedekleri ve Sign in with Apple token iptali gibi konuları gerçek uygulamada ele al. Sırf hesap çıkışı veya uygulama silme yeterli değildir.
 - AdMob app-ads.txt: AdMob panelinde verilen gerçek yayıncı satırını al, repo köküne `app-ads.txt` olarak kaydet. Yayıncı ID'si doğrulanmadığı için bu dosya eklenmedi.
 - Referanslar: https://developer.apple.com/app-store/review/guidelines/ ; https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/ ; https://support.google.com/googleplay/android-developer/answer/10144311 ; https://www.kvkk.gov.tr/Icerik/2033/Aydinlatma-Yukumlulugu- ; https://developers.google.com/admob/ios/privacy/data-disclosure
 
