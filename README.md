@@ -1,4 +1,4 @@
-# Kargo Şirketi Simülasyonu — AKM Gamez web sitesi
+# Kargo Tycoon — AKM Gamez web sitesi
 
 Statik HTML/CSS/JS. npm, React veya derleme gerekmez. Oyun dosyalarından bağımsızdır. Görseller oyunun mevcut ekran görüntüleri ve ikonundan dönüştürülmüştür.
 

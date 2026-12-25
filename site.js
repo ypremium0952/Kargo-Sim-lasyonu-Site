@@ -13,6 +13,6 @@ for (const [key, url] of [['ios', SITE.iosUrl], ['android', SITE.androidUrl]]) {
   } catch {}
 }
 if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(SITE.contactEmail)) {
-  for (const el of document.querySelectorAll('[data-contact]')) {el.textContent = SITE.contactEmail; el.href = 'mailto:' + SITE.contactEmail + (el.dataset.contact === 'delete' ? '?subject=' + encodeURIComponent('Kargo Şirketi Simülasyonu – Hesap ve veri silme talebi') : ''); el.hidden = false;}
+  for (const el of document.querySelectorAll('[data-contact]')) {el.textContent = SITE.contactEmail; el.href = 'mailto:' + SITE.contactEmail + (el.dataset.contact === 'delete' ? '?subject=' + encodeURIComponent('Kargo Tycoon – Hesap ve veri silme talebi') : ''); el.hidden = false;}
   for (const el of document.querySelectorAll('[data-contact-missing]')) el.hidden = true;
 }
