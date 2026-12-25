@@ -2,3 +2,5 @@
 .features6 article:nth-child(4){background:#e8e2f0}.features6 article:nth-child(5){background:#dfeaf2}.features6 article:nth-child(6){background:#f2ead2}
 .gallery8{grid-template-columns:repeat(4,1fr)}
 @media(max-width:800px){.gallery8{grid-template-columns:repeat(2,1fr)}}
+
+.gallery6{grid-template-columns:repeat(6,1fr)}@media(max-width:800px){.gallery6{grid-template-columns:repeat(2,1fr)}}
